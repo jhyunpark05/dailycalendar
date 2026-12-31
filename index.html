@@ -518,7 +518,7 @@
       const startVal = readTimeSelects(editStartRefs);
       const endVal = readTimeSelects(editEndRefs);
       if (startVal && endVal && timeToMinutes(endVal) <= timeToMinutes(startVal)){
-        editError.textContent = "That time doesn't make sense... learn some maths";
+        editError.textContent = 'End time must be after the start time.';
         editError.classList.add('dtc-show');
       }
     }
@@ -536,7 +536,7 @@
       const startVal = readTimeSelects(editStartRefs);
       const endVal = readTimeSelects(editEndRefs);
       if (startVal && endVal && timeToMinutes(endVal) <= timeToMinutes(startVal)){
-        editError.textContent = "That time doesn't make sense... learn some maths";
+        editError.textContent = 'End time must be after the start time.';
         editError.classList.add('dtc-show');
         return;
       }
@@ -629,7 +629,7 @@
     const startVal = readTimeSelects(newStartRefs);
     const endVal = readTimeSelects(newEndRefs);
     if (timeToMinutes(endVal) <= timeToMinutes(startVal)){
-      showAddError(null, "That time doesn't make sense... learn some maths");
+      showAddError(null, 'End time must be after the start time.');
     }
   }
 
@@ -646,7 +646,7 @@
 
   function showAddError(missingParts, customMessage){
     const errorEl = document.getElementById('dtc-add-error');
-    errorEl.textContent = customMessage ? customMessage : ('You forgot to add the ' + joinWithAnd(missingParts) + ' noob!');
+    errorEl.textContent = customMessage ? customMessage : ('Please enter the ' + joinWithAnd(missingParts) + '.');
     errorEl.classList.add('dtc-show');
   }
 
@@ -675,7 +675,7 @@
     const startVal = readTimeSelects(newStartRefs);
     const endVal = readTimeSelects(newEndRefs);
     if (timeToMinutes(endVal) <= timeToMinutes(startVal)){
-      showAddError(null, "That time doesn't make sense... learn some maths");
+      showAddError(null, 'End time must be after the start time.');
       return;
     }
     clearAddError();
