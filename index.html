@@ -719,7 +719,7 @@
   }
 
   function buildExportText(days){
-    const lines = ['CALENDAR OF DOOM', 'Exported ' + new Date().toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' }), ''];
+    const lines = ['PERSONAL CALENDAR', 'Exported ' + new Date().toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' }), ''];
     days.forEach(day => {
       lines.push(keyToDate(day.key).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' }));
       day.tasks.forEach(t => {
@@ -732,7 +732,7 @@
   }
 
   function buildTextMessage(days){
-    const lines = ['Calendar of Doom'];
+    const lines = ['Personal Calendar'];
     days.forEach(day => {
       lines.push('');
       lines.push(keyToDate(day.key).toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' }));
@@ -758,7 +758,7 @@
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'calendar-of-doom-' + todayKey + '.txt';
+    a.download = 'personal-calendar-' + todayKey + '.txt';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
