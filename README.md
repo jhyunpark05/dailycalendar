@@ -46,7 +46,6 @@ A simple month calendar for planning your day. Add tasks with a start and end ti
 | Tasks stay in the browser | Private, with no sign-up | No syncing between devices |
 | Text sharing uses your own messaging app | You see the message and press send | It can't send automatically |
 | One HTML file | Easy to host, copy and read | Harder to test and grow |
-| Jokey error messages | Gives a plain tool some personality | Not to everyone's taste |
 
 ### Background research
 
