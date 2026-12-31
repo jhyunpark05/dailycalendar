@@ -2,6 +2,8 @@
 
 A simple month calendar for planning your day. Add tasks with a start and end time, tick them off, and share the list by file or text message. No account needed.
 
+**About this project:** a personal side project I built for fun. It's free and isn't monetized.
+
 **[Open the live app](https://jhyunpark05.github.io/dailycalendar/)**
 
 ![December calendar with a few tasks, and the selected day's task list below it](docs/calendar.png)
